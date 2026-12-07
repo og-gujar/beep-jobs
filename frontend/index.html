@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffd900">
+  <title>Beep Jobs — Find your next move</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Beep Jobs home"><span class="brand-mark">b.</span><span>beep<span class="brand-dot">jobs</span></span></a>
+    <nav class="nav-links">
+      <a href="#jobs">Explore jobs</a>
+      <a href="#why-beep">Why Beep?</a>
+    </nav>
+    <a class="header-cta" href="#jobs">Find your role <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="limited-tag">YOUR NEXT MOVE STARTS HERE</div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="live-dot"></span> LESS SCROLLING. MORE GETTING HIRED.</p>
+        <h1>JOB<br><span class="hero-highlight">HUNTING</span><br>JUST GOT<br><span class="script-word">easier.</span></h1>
+        <p class="hero-copy">Good opportunities. No endless searching.<br>Find a role that gets you moving.</p>
+        <a class="hero-button" href="#jobs">Find your next role <span>↘</span></a>
+      </div>
+      <div class="hero-sticker sticker-one">FRESHER<br>FRIENDLY ✳</div>
+      <div class="hero-sticker sticker-two">PUNE<br>& BEYOND</div>
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="scroll-cue">SCROLL TO EXPLORE ↓</div>
+    </section>
+
+    <section class="jobs-section" id="jobs">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE OPPORTUNITY BOARD</p>
+          <h2>Find your <span>thing.</span></h2>
+          <p class="section-subtitle">Search roles, pick your city, and make your next move.</p>
+        </div>
+        <div class="job-count"><strong id="job-count">—</strong><span>JOBS<br>FOUND</span></div>
+      </div>
+
+      <div class="search-panel">
+        <label class="search-field">
+          <span class="field-icon">⌕</span>
+          <input id="role-search" type="search" placeholder="Search roles — e.g. Data Analyst" autocomplete="off">
+        </label>
+        <label class="select-field">
+          <span class="sr-only">Choose city</span>
+          <select id="city-filter">
+            <option value="">All cities</option>
+            <option value="Pune">Pune</option>
+            <option value="Bengaluru">Bengaluru</option>
+            <option value="Mumbai">Mumbai</option>
+            <option value="Hyderabad">Hyderabad</option>
+            <option value="Delhi">Delhi</option>
+            <option value="Gurugram">Gurugram</option>
+            <option value="Chennai">Chennai</option>
+          </select>
+        </label>
+        <label class="fresher-toggle"><input id="fresher-only" type="checkbox" checked><span class="toggle-ui"></span><span>Fresher friendly</span></label>
+        <button id="search-button" class="search-button" type="button">Search jobs <span>↗</span></button>
+      </div>
+
+      
+<div class="results-meta">
+  <span id="results-label">Loading opportunities...</span>
+
+  <div class="results-controls">
+    <label for="sort-filter">Sort by:</label>
+    <select id="sort-filter">
+      <option value="latest">Latest first</option>
+      <option value="oldest">Oldest first</option>
+      <option value="experience-low">Experience: Low to High</option>
+      <option value="experience-high">Experience: High to Low</option>
+    </select>
+
+    <button id="clear-button" class="clear-button" type="button">
+      Clear filters ↺
+    </button>
+  </div>
+</div>
+      <div id="job-list" class="job-grid" aria-live="polite"></div>
+      <div id="error-message" class="error-message" hidden></div>
+    </section>
+
+    <section class="why-section" id="why-beep">
+      <p class="eyebrow">THE BEEP WAY</p>
+      <h2>Less job-board energy.<br><span>More main-character energy.</span></h2>
+      <div class="benefit-grid">
+        <article class="benefit-card"><div class="benefit-icon green">↗</div><h3>Find your fit</h3><p>Search by role and location to focus on opportunities that make sense for you.</p></article>
+        <article class="benefit-card"><div class="benefit-icon yellow">⌕</div><h3>Keep it simple</h3><p>Clear job details, experience expectations, and direct application links.</p></article>
+        <article class="benefit-card"><div class="benefit-icon coral">✳</div><h3>Make a move</h3><p>Your next opportunity could be one good search away. Go explore.</p></article>
+      </div>
+    </section>
+
+    <section class="bottom-cta">
+      <p class="eyebrow">READY WHEN YOU ARE</p>
+      <h2>Make your next<br>move a good one.</h2>
+      <a href="#jobs" class="dark-button">Explore opportunities <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#"><span class="brand-mark">b.</span><span>beep<span class="brand-dot">jobs</span></span></a><span>Built for the next generation of work.</span><a href="#jobs">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
